@@ -52,7 +52,7 @@ pub trait ChatBidirectionalUsecaseTrait {
 // 実行するユースケースの構造体
 #[derive(Clone)]
 pub struct ChatBidirectionalUsecase {
-    logger: Arc<dyn LoggerTrait + 'static>,
+    pub logger: Arc<dyn LoggerTrait + 'static>,
 }
 
 impl ChatBidirectionalUsecase {
