@@ -1,23 +1,3 @@
-// fn main() {
-//     println!("Hello, world!");
-// }
-
-// モジュールのインポート
-// mod configs;
-// mod contexts;
-// mod errors;
-// mod interceptors;
-// mod loggers;
-// mod middleware;
-// mod repositories;
-// mod routers;
-// mod server;
-// mod services;
-// mod usecases;
-// use configs::config::get_config;
-// use loggers::logger::init_logger;
-// use routers::router::router;
-
 // Arc（ヒープ上に確保されたある値の所有権を、複数のスレッド間で安全に共有するためのスマートポインタ）
 use std::sync::Arc;
 
